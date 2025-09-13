@@ -1,0 +1,18 @@
+# Ignore log files
+*.log
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Ignore IDE-specific files
+.idea/
+.vscode/

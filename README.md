@@ -310,3 +310,34 @@ Regular user keys have a higher default limit.
 
 Getting this means that the request didn't include an API key. See [Keys](#keys) above to get a key and learn how to use the API. You can use the DEMO_KEY as a temporary solution, but this has a lower limit. Getting a key for api.govinfo.gov also grants you access to a number of other [Federal APIs](https://api.data.gov/docs/)
 
+## Mock API Server
+
+This repository includes a mock API server that simulates the `/collections` endpoint of the `govinfo` API. This is useful for local development and testing without hitting the real API.
+
+### Running the mock server
+
+1.  **Install dependencies:**
+
+    The mock server requires the Flask library. You can install it using pip:
+
+    ```bash
+    pip install Flask
+    ```
+
+2.  **Start the server:**
+
+    Run the `mock_api.py` script to start the server:
+
+    ```bash
+    python mock_api.py
+    ```
+
+    The server will start on `http://127.0.0.1:5000`.
+
+3.  **Test the endpoint:**
+
+    You can now make requests to the `/collections` endpoint on the mock server:
+
+    ```bash
+    curl http://127.0.0.1:5000/collections
+    ```
